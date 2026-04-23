@@ -1,0 +1,4 @@
+*.codesieve-cache/*
+*.pytest_cache/*
+
+*.pyc
